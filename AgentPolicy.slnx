@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AgentPolicy.Api/AgentPolicy.Api.csproj" />
+    <Project Path="src/AgentPolicy.Core/AgentPolicy.Core.csproj" />
+    <Project Path="src/AgentPolicy.Infrastructure/AgentPolicy.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgentPolicy.Tests/AgentPolicy.Tests.csproj" />
+  </Folder>
+</Solution>
